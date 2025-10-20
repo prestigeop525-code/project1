@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // list 
+        var user =[20,25,30,40,60 ,'name', 'place','animal']
+        console.log(user)
+        console.log(user[2])
+        console.log(user[3])
+        console.log(user[4])
+        console.log(user[5])
+        console.log(user[6])
+
+        // push and pop 
+        user.push('shahmeer')
+        user.push('cricket')
+        console.log(user)
+
+
+        user.pop()
+        console.log(user)
+
+
+        user.shift()
+        user.shift()
+        console.log(user)
+
+
+        user.unshift('heheh')
+        user.unshift('hhghg')
+        console.log(user)
+
+        // slice
+        
+        
+        
+    </script>
+    <script>
+        function calculate(sub1,sub2,sub3,symbol){
+            if(symbol=='+'){
+                console.log('sum:',sub1+sub2+sub3)
+            }else if(symbol=="-"){
+                console.log('minus:',sub1-sub2-sub3)
+            }else if(symbol=='*'){
+                console.log('mul:',sub1*sub2*sub3)
+            }else if(symbol=='/'){
+                console.log('div',sub1/sub2/sub3)
+            }else("enter write operator")
+            calculate(60,70,'+')
+        }
+        
+    </script>
+</body>
+</html>
